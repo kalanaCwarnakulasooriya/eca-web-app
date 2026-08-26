@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/page": "/",
+  "/doctors/page": "/doctors",
+  "/dashboard/page": "/dashboard",
+  "/appointments/page": "/appointments",
+  "/patients/page": "/patients"
+}

@@ -1,0 +1,54 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/_not-found/page-7ed1d1e720121d1c.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/css/8b6e84cea6655e5d.css",
+      "static/chunks/app/layout-63c0c4d12373cb7f.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/page-c1143e9aab643941.js"
+    ],
+    "/doctors/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/doctors/page-5512545e6981ff1d.js"
+    ],
+    "/dashboard/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/dashboard/page-f1a50aaa2c95fbcd.js"
+    ],
+    "/appointments/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/appointments/page-a32c5f6d6883679d.js"
+    ],
+    "/patients/page": [
+      "static/chunks/webpack-1d56aa142304dcc1.js",
+      "static/chunks/3466f3f1-c96f853f58dc03ee.js",
+      "static/chunks/706-669b7b2d1b550351.js",
+      "static/chunks/main-app-67a9d74b916d3a8d.js",
+      "static/chunks/app/patients/page-cda43746ad7827c5.js"
+    ]
+  }
+}
