@@ -1,8 +1,8 @@
 # Healthcare Clinic Web Application - Webapp Super Repo
 
-**Student Name**: Enterprise Cloud Developer  
-**Student ID**: IJSE-ITS-2130-STUDENT  
-**GCP Project ID**: healthcare-eca-2130  
+**Student Name**: Kalana Warnakulasooriya 
+**Student ID**: 241722058
+**GCP Project ID**: healthcare-kalana 
 
 ## Overview
 Next.js / React full-stack frontend application built with Tailwind CSS, Lucide Icons, and centralized API Client (`lib/api.ts`). Deployed as Serverless / PaaS (Google Cloud Run).
